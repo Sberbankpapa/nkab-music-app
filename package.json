@@ -1,0 +1,19 @@
+{
+  "name": "nkab-music",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "СШ / NKAB — устанавливаемая музыкальная платформа с личной облачной фонотекой",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  }
+}

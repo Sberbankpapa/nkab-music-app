@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "СШ / NKAB — музыкальный союз",
+  "short_name": "NKAB",
+  "description": "Музыкальный союз СШ / NKAB: личная фонотека и сообщество участников.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#23090d",
+  "theme_color": "#74151d",
+  "categories": ["music", "entertainment", "social"],
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
